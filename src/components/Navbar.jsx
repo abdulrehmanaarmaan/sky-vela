@@ -1,15 +1,15 @@
 import React from 'react';
-import navIcon from '../assets/03E4929F-6E97-4BEF-B565-DFC5E640D2D1 2.png';
-import leftArrow from '../assets/arrow-left-02.png';
-import flag from '../assets/Flag.png'
-import arrowDown from '../assets/Arrow-down.png'
+import navIcon from '../../public/03E4929F-6E97-4BEF-B565-DFC5E640D2D1 2.png';
+import leftArrow from '../../public/arrow-left-02.png';
+import flag from '../../public/Flag.png'
+import arrowDown from '../../public/Arrow-down.png'
 
 const Navbar = () => {
 
     const navLinks = ['Flights', 'Hotels', 'Packages', 'Activities', 'Transfers'];
 
     return (
-        <nav className='px-37.5 pt-2.5 pb-4 flex justify-between'>
+        <nav className='px-37.5 pt-2.5 pb-4 flex items-center justify-between'>
             <img src={navIcon} alt="" className='w-40 h-13.5' />
 
             <div className='flex items-center gap-8.75'>

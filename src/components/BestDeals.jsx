@@ -1,8 +1,8 @@
 import React from 'react';
 import FlightCard from './FlightCard';
-import QatarAirwaysLogo from '../assets/Frame 2147235767.png'
-import EmiratesLogo from '../assets/Emirates_(airline)-Logo.wine 1.png'
-import JazeeraAirwaysLogo from '../assets/Jazeera_Airways-Logo.wine 1.png'
+import QatarAirwaysLogo from '../../public/Frame 2147235767.png'
+import EmiratesLogo from '../../public/Emirates_(airline)-Logo.wine 1.png'
+import JazeeraAirwaysLogo from '../../public/Jazeera_Airways-Logo.wine 1.png'
 
 const BestDeals = () => {
 
@@ -29,13 +29,17 @@ const BestDeals = () => {
 
     return (
         <div className='w-285 pt-24 pb-12 mx-auto'>
-            <h1 className='text-[#5B616E]'>Best Deals</h1>
-            <span className='text-[32px] text-[#1E2358] font-semibold mt-1 mb-8'>Featured Flights</span>
+            <div className='flex justify-between'>
+                <span>
+                    <h1 className='text-[#5B616E]'>Best Deals</h1>
+                    <span className='text-[32px] text-[#1E2358] font-semibold mt-1'>Featured Flights</span>
+                </span>
 
-            <div className='flex gap-3 justify-center'>
-                {flights.map(flight => <FlightCard flight={flight} key={flight?.id}></FlightCard>)}
+                <span className='text-[#1E2358] tex-[14px] font-semibold'>View All</span>
             </div>
-
+            <div className='flex justify-between mt-8'>
+                {flights.map(flight => <FlightCard flight={flight} key={flight?.id} />)}
+            </div>
         </div>
     );
 };
