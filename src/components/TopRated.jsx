@@ -30,9 +30,9 @@ const TopRated = () => {
     ]
 
     return (
-        <div className='w-285 pt-12 pb-12 mx-auto'>
+        <div className='max-w-289 pt-12 pb-12 mx-auto px-4'>
 
-            <div className='flex justify-between'>
+            <div className='flex justify-between flex-col md:flex-row md:justify-between text-center md:text-left'>
                 <span>
                     <h1 className='text-[#5B616E]'>Top Rated</h1>
                     <span className='text-[32px] text-[#1E2358] font-semibold mt-1'>Popular Hotels</span>
@@ -40,7 +40,7 @@ const TopRated = () => {
                 <span className='text-[#1E2358] tex-[14px] font-semibold'>View All</span>
             </div>
 
-            <div className='flex gap-5 mt-8'>
+            <div className='flex gap-3 mt-8 flex-wrap justify-center md:justify-start w-fit mx-auto'>
                 {hotels.map(hotel => <HotelCard hotel={hotel} key={hotel?.id} />)}
             </div>
         </div>

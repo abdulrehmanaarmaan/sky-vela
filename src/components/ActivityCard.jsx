@@ -3,7 +3,7 @@ import { FaMapMarkerAlt, FaStar } from 'react-icons/fa';
 
 const ActivityCard = ({ activity }) => {
     return (
-        <div className="w-[366.67px] overflow-hidden">
+        <div className="max-w-[366.67px] overflow-hidden">
             {/* Image Container */}
             <div className="relative w-full aspect-[734/527] mb-3">
                 {/* Main Image */}

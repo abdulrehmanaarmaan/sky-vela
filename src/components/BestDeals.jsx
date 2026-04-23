@@ -28,8 +28,8 @@ const BestDeals = () => {
     ];
 
     return (
-        <div className='w-285 pt-24 pb-12 mx-auto'>
-            <div className='flex justify-between'>
+        <div className='max-w-289 pt-24 pb-12 mx-auto px-4'>
+            <div className='flex flex-col md:flex-row justify-center md:justify-between text-center md:text-left'>
                 <span>
                     <h1 className='text-[#5B616E]'>Best Deals</h1>
                     <span className='text-[32px] text-[#1E2358] font-semibold mt-1'>Featured Flights</span>
@@ -37,7 +37,7 @@ const BestDeals = () => {
 
                 <span className='text-[#1E2358] tex-[14px] font-semibold'>View All</span>
             </div>
-            <div className='flex justify-between mt-8'>
+            <div className='flex flex-wrap md:flex-row gap-3 mt-8 justify-center md:justify-start'>
                 {flights.map(flight => <FlightCard flight={flight} key={flight?.id} />)}
             </div>
         </div>

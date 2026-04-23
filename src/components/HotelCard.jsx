@@ -9,7 +9,7 @@ const HotelCard = ({ hotel }) => {
     const { name, location, image, badge } = hotel
 
     return (
-        <div className="w-[366.67px] rounded-xl p-4 bg-[#FFFFFF] shadow-md overflow-hidden border border-gray-100 relative">
+        <div className="max-w-[366.67px] rounded-xl p-4 bg-[#FFFFFF] shadow-md overflow-hidden border border-gray-100 relative">
             {/* Badge */}
             <div className="absolute top-6.5 left-0 z-1">
                 <div className='relative'>
